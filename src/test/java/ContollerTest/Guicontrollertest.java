@@ -1,4 +1,4 @@
-package student;
+package ContollerTest;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
